@@ -10,3 +10,5 @@ Retired business school professor, corporate executive and lifelong technology e
 - Practical technology solutions for everyday life
 
 *Onward and upward.*
+
+<img src="assets/onward-labs.png" alt="Onward Labs" width="340" />
