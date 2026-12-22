@@ -11,3 +11,4 @@ Retired business school professor, corporate executive and lifelong technology e
 
 *Onward and upward.*
 
+<img src="assets/dendrdd-led.png" alt="Dendrdd LED logo" width="420" />
